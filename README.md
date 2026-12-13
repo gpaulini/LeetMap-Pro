@@ -17,12 +17,19 @@
   <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-gray?style=for-the-badge" alt="MIT License" /></a>
 </p>
 
+<p align="center">
+  <b>⭐ If LeetMap Pro helps your prep, please <a href="https://github.com/saitarrun/LeetMap-Pro">star the repo</a> — it helps other engineers discover it.</b><br/>
+  Want to help build it? See <a href="CONTRIBUTING.md">CONTRIBUTING.md</a> and the <a href="https://github.com/saitarrun/LeetMap-Pro/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22">good first issues</a>.
+</p>
+
+> Dataset snapshot (2026-12-13): 663 companies in `public/data/companies.json` and 75 SQL companies in `public/data/sql-companies.json` — hence the durable "660+" / "73+" floors used across the site and this README.
+
 ---
 
 ## 🌐 Explore Live Hubs
 
 - 🏢 **[Company-Wise DSA Questions](https://www.leetmap-pro.com)** — Browse community-reported questions from **660+ tech companies** (Google, Meta, Amazon, Apple, Netflix, Microsoft, Bloomberg, Citadel, Uber, and more).
-- 🗄️ **[Company-Wise SQL Practice Hub](https://www.leetmap-pro.com/sql)** — Curated SQL and database interview questions across 73 top companies for Software Engineers, Data Engineers, and Data Analysts.
+- 🗄️ **[Company-Wise SQL Practice Hub](https://www.leetmap-pro.com/sql)** — Curated SQL and database interview questions across 73+ top companies for Software Engineers, Data Engineers, and Data Analysts.
 - 🧩 **[Interactive DSA Coding Patterns](https://www.leetmap-pro.com/patterns)** — Master 22 core interview patterns including Sliding Window, Two Pointers, Monotonic Stack, Graph Traversal, and Dynamic Programming.
 - 🗺️ **[Visual Strategy Roadmap](https://www.leetmap-pro.com/strategy)** — Interactive directed graph mapping optimal study paths from basics to advanced topics.
 - ⏱️ **[Big-O Time & Space Complexity Guide](https://www.leetmap-pro.com/patterns/time-complexity)** — Comprehensive reference for data structure complexities and algorithm efficiency.
