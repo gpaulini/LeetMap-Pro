@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-16",
-  "link": "https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/",
-  "id": "3738",
-  "title": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
-  "slug": "longest-non-decreasing-subarray-after-replacing-at-most-one-element",
+  "date": "2026-12-17",
+  "link": "https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/",
+  "id": "3872",
+  "title": "Longest Arithmetic Sequence After Changing At Most One Element",
+  "slug": "longest-arithmetic-sequence-after-changing-at-most-one-element",
   "difficulty": "MEDIUM",
   "topics": [
     "Array",
-    "Dynamic Programming"
+    "Enumeration"
   ],
-  "fetchedAt": 1797417715261
+  "fetchedAt": 1797480171339
 }

@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "lastSynced": 1797417721621,
-  "lastSyncedISO": "2026-12-16T10:42:01Z",
+  "lastSynced": 1797480175786,
+  "lastSyncedISO": "2026-12-17T04:02:55Z",
   "commitSha": "2b71796+e095c25+03850eb",
   "sources": [
     {
@@ -29,7 +29,7 @@
     },
     {
       "name": "LeetCode Live Daily Challenge",
-      "dailyProblem": "#3738 Longest Non-Decreasing Subarray After Replacing at Most One Element",
+      "dailyProblem": "#3872 Longest Arithmetic Sequence After Changing At Most One Element",
       "description": "Active 24-hour questionOfToday daily challenge"
     },
     {
@@ -41,5 +41,5 @@
   "companiesCount": 685,
   "uniqueProblemsCount": 3468,
   "sqlProblemsCount": 194,
-  "durationSeconds": 9.11
+  "durationSeconds": 6.34
 }
