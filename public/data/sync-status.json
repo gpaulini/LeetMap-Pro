@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "lastSynced": 1797480175786,
-  "lastSyncedISO": "2026-12-17T04:02:55Z",
+  "lastSynced": 1797564330895,
+  "lastSyncedISO": "2026-12-18T03:25:30Z",
   "commitSha": "2b71796+e095c25+03850eb",
   "sources": [
     {
@@ -24,12 +24,12 @@
     },
     {
       "name": "LeetCode Official GraphQL (Company Tags)",
-      "tagsCount": 976,
+      "tagsCount": 975,
       "description": "Live company tags & frequency metadata from LeetCode"
     },
     {
       "name": "LeetCode Live Daily Challenge",
-      "dailyProblem": "#3872 Longest Arithmetic Sequence After Changing At Most One Element",
+      "dailyProblem": "#3500 Minimum Cost to Divide Array Into Subarrays",
       "description": "Active 24-hour questionOfToday daily challenge"
     },
     {
@@ -41,5 +41,5 @@
   "companiesCount": 685,
   "uniqueProblemsCount": 3468,
   "sqlProblemsCount": 194,
-  "durationSeconds": 6.34
+  "durationSeconds": 7.77
 }
