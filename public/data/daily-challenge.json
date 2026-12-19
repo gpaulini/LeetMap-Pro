@@ -1,15 +1,14 @@
 {
-  "date": "2026-12-18",
-  "link": "https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/",
-  "id": "3500",
-  "title": "Minimum Cost to Divide Array Into Subarrays",
-  "slug": "minimum-cost-to-divide-array-into-subarrays",
-  "difficulty": "HARD",
+  "date": "2026-12-19",
+  "link": "https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/",
+  "id": "1961",
+  "title": "Check If String Is a Prefix of Array",
+  "slug": "check-if-string-is-a-prefix-of-array",
+  "difficulty": "EASY",
   "topics": [
     "Array",
-    "Dynamic Programming",
-    "Prefix Sum",
-    "Li Chao Tree"
+    "Two Pointers",
+    "String"
   ],
-  "fetchedAt": 1797564325824
+  "fetchedAt": 1797650411343
 }
