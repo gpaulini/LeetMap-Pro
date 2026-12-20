@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "lastSynced": 1797650417314,
-  "lastSyncedISO": "2026-12-19T03:20:17Z",
+  "lastSynced": 1797735598247,
+  "lastSyncedISO": "2026-12-20T02:59:58Z",
   "commitSha": "2b71796+e095c25+03850eb",
   "sources": [
     {
@@ -29,7 +29,7 @@
     },
     {
       "name": "LeetCode Live Daily Challenge",
-      "dailyProblem": "#1961 Check If String Is a Prefix of Array",
+      "dailyProblem": "#2104 Sum of Subarray Ranges",
       "description": "Active 24-hour questionOfToday daily challenge"
     },
     {
@@ -41,5 +41,5 @@
   "companiesCount": 685,
   "uniqueProblemsCount": 3468,
   "sqlProblemsCount": 194,
-  "durationSeconds": 9.93
+  "durationSeconds": 6.09
 }
