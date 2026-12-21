@@ -1,12 +1,12 @@
 {
   "status": "success",
-  "lastSynced": 1797735598247,
-  "lastSyncedISO": "2026-12-20T02:59:58Z",
-  "commitSha": "2b71796+e095c25+03850eb",
+  "lastSynced": 1797823313811,
+  "lastSyncedISO": "2026-12-21T03:21:53Z",
+  "commitSha": "fd80a9a+e095c25+03850eb",
   "sources": [
     {
       "name": "liquidslr/leetcode-company-wise-problems",
-      "commit": "2b717962",
+      "commit": "fd80a9a2",
       "companies": 470,
       "description": "Primary high-frequency company problem archives"
     },
@@ -29,7 +29,7 @@
     },
     {
       "name": "LeetCode Live Daily Challenge",
-      "dailyProblem": "#2104 Sum of Subarray Ranges",
+      "dailyProblem": "#2060 Check if an Original String Exists Given Two Encoded Strings",
       "description": "Active 24-hour questionOfToday daily challenge"
     },
     {
@@ -39,7 +39,7 @@
     }
   ],
   "companiesCount": 685,
-  "uniqueProblemsCount": 3468,
+  "uniqueProblemsCount": 3491,
   "sqlProblemsCount": 194,
-  "durationSeconds": 6.09
+  "durationSeconds": 6.99
 }
